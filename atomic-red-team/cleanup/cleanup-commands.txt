@@ -1,0 +1,2 @@
+Commands used to stop the test : 
+Remove-Item -Recurse -Force C:\AtomicRedTeam
